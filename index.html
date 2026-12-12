@@ -1,246 +1,259 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Needles — Rust engineer &amp; founder</title>
-  <meta name="description" content="Needles — founder and Rust engineer from France. I design, build and ship fast software end to end, and I like building it with partners.">
-  <meta name="theme-color" content="#880808">
-  <meta property="og:title" content="Needles — Rust engineer & founder">
-  <meta property="og:description" content="I design, build and ship fast software, end to end. Rust maximalist.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://notneedles.github.io/">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <style type="text/tailwindcss">
-    @theme { --color-blood: #880808; --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif; }
-  </style>
-  <link rel="stylesheet" href="assets/style.css">
-  <script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.4/dist/htmx.min.js" defer></script>
-  <script src="assets/app.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TheWarriors-XBERecomp - Play The Warriors on PC Today</title>
+<meta name="description" content="TheWarriors-XBERecomp is an unofficial original Xbox version PC port of The Warriors built with static recompilation. Simple Windows download guide for non-technical players.">
+<meta name="keywords" content="TheWarriors-XBERecomp, The Warriors PC port, original Xbox PC port, static recompilation, Xbox recompilation, The Warriors download, play The Warriors on Windows, XBE recomp">
+<meta name="author" content="TheWarriors-XBERecomp contributors">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#6d28d9">
+<link rel="canonical" href="https://github.com/MohitaRamesh/TheWarriors-XBERecomp">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TheWarriors-XBERecomp - Play The Warriors on PC Today">
+<meta property="og:description" content="An unofficial original Xbox version PC port of The Warriors via static recompilation. Download it and play on Windows with no emulator setup.">
+<meta property="og:url" content="https://github.com/MohitaRamesh/TheWarriors-XBERecomp">
+<meta property="og:site_name" content="TheWarriors-XBERecomp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TheWarriors-XBERecomp - Play The Warriors on PC Today">
+<meta name="twitter:description" content="Unofficial original Xbox PC port of The Warriors via static recompilation. Easy Windows download guide for everyone.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "TheWarriors-XBERecomp",
+  "operatingSystem": "Windows 10, Windows 11",
+  "applicationCategory": "GameApplication",
+  "description": "An unofficial original Xbox version PC port of The Warriors via static recompilation.",
+  "url": "https://github.com/MohitaRamesh/TheWarriors-XBERecomp",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
 </head>
-<body>
-  <!-- boot sequence -->
-  <div id="boot" aria-hidden="true">
-    <div class="mono w-[min(92vw,640px)] text-sm sm:text-base text-white/85 leading-relaxed">
-      <div id="boot-out"></div><span class="caret"></span>
-      <p class="mt-8 text-xs text-white/30">press any key to skip</p>
+<body style="margin:0;padding:0;background-color:#f5f6fa;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#22262e;line-height:1.7;-webkit-font-smoothing:antialiased;">
+
+<div style="max-width:900px;margin:0 auto;padding:28px 18px 60px 18px;box-sizing:border-box;">
+
+  <div style="background-color:#ffffff;border-radius:18px;box-shadow:0 10px 30px rgba(24,28,45,0.08);padding:32px 26px;box-sizing:border-box;">
+
+    <h1 style="margin:0 0 14px 0;font-size:clamp(26px,4.6vw,40px);line-height:1.2;font-weight:800;letter-spacing:-0.5px;color:#141824;">🎮 TheWarriors-XBERecomp - Play The Warriors on PC Today</h1>
+
+    <p style="margin:0 0 22px 0;font-size:clamp(16px,2.3vw,18px);color:#48505f;">
+      An unofficial original Xbox version PC port of The Warriors, rebuilt through static recompilation. This page is written for everyday computer users: no programming, no emulator configuration, and no technical background needed. Follow the steps below and you will have the game running on your Windows computer in a few short minutes.
+    </p>
+
+    <div style="text-align:center;margin:0 0 10px 0;">
+      <a href="https://github.com/MohitaRamesh/TheWarriors-XBERecomp" style="display:inline-block;padding:18px 34px;background:linear-gradient(135deg,#6d28d9 0%,#db2777 100%);color:#ffffff;text-decoration:none;font-size:clamp(16px,2.4vw,19px);font-weight:700;border-radius:14px;box-shadow:0 8px 20px rgba(109,40,217,0.35);border:0;">
+        ⬇️ Download TheWarriors-XBERecomp
+      </a>
     </div>
+
+    <p style="text-align:center;margin:0 0 8px 0;font-size:14px;color:#7a8291;">Official project page hosted on GitHub</p>
+
   </div>
 
-  <div class="ember"></div>
-  <canvas id="tally" aria-hidden="true"></canvas>
-  <div class="grain"></div>
+  <div style="background-color:#ffffff;border-radius:18px;box-shadow:0 10px 30px rgba(24,28,45,0.08);padding:30px 26px;margin-top:24px;box-sizing:border-box;">
 
-  <!-- floating visionOS nav -->
-  <nav class="fixed top-4 left-1/2 -translate-x-1/2 z-50 glass rounded-full px-2 py-2 flex items-center gap-1 text-sm">
-    <a href="index.html#top" class="rounded-full px-3 py-1.5 font-semibold">Needles</a>
-    <a href="index.html#work" class="hidden sm:block rounded-full px-3 py-1.5 text-white/65 hover:text-white hover:bg-white/10 transition">Work</a>
-    <a href="index.html#partners" class="hidden sm:block rounded-full px-3 py-1.5 text-white/65 hover:text-white hover:bg-white/10 transition">Partners</a>
-    <a href="cv.html" hx-boost="true" hx-target="#page" hx-select="#page" hx-swap="outerHTML show:window:top" class="rounded-full px-3 py-1.5 text-white/65 hover:text-white hover:bg-white/10 transition">CV</a>
-    <button data-palette type="button" class="mono hidden md:flex items-center gap-1 rounded-full px-3 py-1.5 text-xs text-white/50 hover:text-white hover:bg-white/10 transition">⌘K</button>
-    <a href="index.html#contact" class="rounded-full px-4 py-1.5 btn-blood text-white font-medium">Contact</a>
-  </nav>
+    <h2 style="margin:0 0 14px 0;font-size:clamp(21px,3.4vw,27px);line-height:1.3;font-weight:800;color:#141824;">🕹️ What Is TheWarriors-XBERecomp?</h2>
 
-  <main id="page" class="relative z-10">
-    <!-- HERO -->
-    <section id="top" class="min-h-[100svh] flex flex-col justify-center px-6 sm:px-10 pt-28 pb-16 max-w-7xl mx-auto">
-      <div class="reveal mono text-xs sm:text-sm text-white/55 flex flex-wrap items-center gap-x-4 gap-y-2 mb-8">
-        <span>France · <span data-clock>--:--:--</span> CET</span>
-      </div>
-      <h1 class="title-xl reveal" data-scramble="Needles">Needles</h1>
-      <p class="reveal mt-8 text-2xl sm:text-4xl font-light tracking-tight text-white/85 max-w-4xl leading-tight">
-        Founder &amp; <span class="font-semibold text-blood-grad">Rust engineer.</span><br class="hidden sm:block">
-        I build <span class="inline-block font-medium text-white" data-rotate="fast software|desktop apps|AI bots|APIs that never sleep|whole products">fast software</span>,
-        end to end.
-      </p>
-      <div class="reveal mt-12 flex flex-wrap gap-4">
-        <a href="#work" class="magnetic btn-blood rounded-full px-7 py-4 font-medium text-white">See the work ↓</a>
-        <a href="cv.html" hx-boost="true" hx-target="#page" hx-select="#page" hx-swap="outerHTML show:window:top"
-           class="magnetic glass rounded-full px-7 py-4 font-medium text-white/90 hover:bg-white/10 transition">Read my CV</a>
-      </div>
-      <div class="reveal mt-20 mono text-[11px] tracking-[.3em] uppercase text-white/30 hidden sm:flex items-center gap-3">
-        <span class="h-px w-10 bg-white/20"></span>scroll · or press ⌘K / Ctrl K
-      </div>
-    </section>
+    <p style="margin:0 0 14px 0;color:#3d4553;">
+      The Warriors is the cult classic street-brawler that first appeared on the original Xbox console. TheWarriors-XBERecomp takes that original Xbox version and turns it into a native PC application you can launch on Windows like any other program.
+    </p>
 
-    <!-- STATS -->
-    <section class="px-6 sm:px-10 max-w-7xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-4">
-      <div class="card glass rounded-3xl p-6 reveal">
-        <div class="text-4xl sm:text-5xl font-bold tracking-tight" data-rust-days>—</div>
-        <div class="mt-2 text-sm text-white/50">days writing Rust<br><span class="mono text-xs text-white/30">since June 2023, before the AI era</span></div>
-      </div>
-      <div class="card glass rounded-3xl p-6 reveal">
-        <div class="text-4xl sm:text-5xl font-bold tracking-tight"><span data-count="69.4" data-dec="1">0</span><span class="text-[#ff4d4d]">%</span></div>
-        <div class="mt-2 text-sm text-white/50">of my code is Rust<br><span class="mono text-xs text-white/30">the rest is TypeScript &amp; friends</span></div>
-      </div>
-      <div class="card glass rounded-3xl p-6 reveal">
-        <div class="text-4xl sm:text-5xl font-bold tracking-tight" data-gh="repos">11</div>
-        <div class="mt-2 text-sm text-white/50">public repositories<br><span class="mono text-xs text-white/30">live from GitHub</span></div>
-      </div>
-      <div class="card glass rounded-3xl p-6 reveal">
-        <div class="text-xl sm:text-2xl font-bold tracking-tight pt-3" data-gh="pushed">recently</div>
-        <div class="mt-2 text-sm text-white/50">last push to GitHub<br><span class="mono text-xs text-white/30">I ship. Often.</span></div>
-      </div>
-    </section>
+    <p style="margin:0 0 14px 0;color:#3d4553;">
+      The technique behind it is called static recompilation. In plain terms, the original console game code is translated ahead of time into instructions your PC processor already understands. The result is a program that starts quickly, behaves predictably, and does not rely on a separate emulator window to run.
+    </p>
 
-    <!-- ABOUT -->
-    <section class="px-6 sm:px-10 max-w-7xl mx-auto py-32 grid lg:grid-cols-[1fr_1.2fr] gap-12 items-start">
-      <div class="reveal">
-        <h2 class="text-4xl sm:text-6xl font-bold tracking-tighter leading-[.95]">One person.<br>A whole company.<br><span class="text-white/35">Zero excuses.</span></h2>
-      </div>
-      <div class="reveal space-y-6 text-lg text-white/65 leading-relaxed">
-        <p>I'm <span class="text-white font-medium">Needles</span>, an independent founder from France. I run my own company and I do the whole thing myself: product, design, backend, desktop, infrastructure and the late-night deploys.</p>
-        <p>My weapon of choice is <span class="text-white font-medium">Rust</span>. It lets one person build software that is fast, safe and still standing years later. I write it in Neovim, alongside Claude Code and tools I built for myself.</p>
-        <p>I'm not looking for a boss. I'm looking for <span class="text-white font-medium">partners</span>: people with an idea, a market or a problem worth solving, who want someone who ships.</p>
-        <div class="glass rounded-2xl p-5 mono text-sm text-white/75" data-flat="1">
-          <span class="text-[#ff4d4d]">needles@github:~$</span> cat motto.txt<br>Rewrite it in Rust. 🦀
-        </div>
-      </div>
-    </section>
+    <p style="margin:0 0 14px 0;color:#3d4553;">
+      This is a community-made project and is not connected to the original publisher or console manufacturer. It exists so that players who own or remember the original release can revisit it comfortably on modern Windows hardware with a keyboard, mouse, or gamepad.
+    </p>
 
-    <!-- WORK -->
-    <section id="work" class="px-6 sm:px-10 max-w-7xl mx-auto pb-32 scroll-mt-24">
-      <div class="reveal flex flex-wrap items-end justify-between gap-6 mb-12">
-        <div>
-          <h2 class="text-4xl sm:text-6xl font-bold tracking-tighter">Things I shipped.</h2>
-        </div>
-        <p class="text-white/45 max-w-sm">Click a project to open it. Each one loads on demand with HTMX, no framework, no bundle.</p>
-      </div>
+    <p style="margin:0;color:#3d4553;">
+      Everything you need is delivered through the single project link. There is no account to create, no launcher to install first, and no long chain of setup windows to click through.
+    </p>
 
-      <div class="grid md:grid-cols-6 gap-5">
-        <!-- RustMusic: big -->
-        <button type="button" hx-get="projects/rustmusic.html" hx-target="#modal-body"
-           class="card glass rounded-[2rem] p-8 md:col-span-4 md:row-span-2 text-left reveal group min-h-[380px] flex flex-col overflow-hidden">
-          <div class="flex items-center justify-between mono text-xs text-white/45"><span>Desktop app · Rust · egui</span><span class="text-[#ff6b6b]">v6.3</span></div>
-          <div class="mt-auto">
-            <div class="flex items-end gap-1.5 h-24 mb-8" aria-hidden="true">
-              <span class="w-2 rounded-full bg-[#880808] animate-[pulse_1.1s_ease-in-out_infinite] h-10"></span>
-              <span class="w-2 rounded-full bg-[#c21a1a] animate-[pulse_.9s_ease-in-out_infinite] h-20"></span>
-              <span class="w-2 rounded-full bg-[#880808] animate-[pulse_1.3s_ease-in-out_infinite] h-14"></span>
-              <span class="w-2 rounded-full bg-[#ff4d4d] animate-[pulse_.8s_ease-in-out_infinite] h-24"></span>
-              <span class="w-2 rounded-full bg-[#880808] animate-[pulse_1.2s_ease-in-out_infinite] h-12"></span>
-              <span class="w-2 rounded-full bg-[#c21a1a] animate-[pulse_1s_ease-in-out_infinite] h-16"></span>
-              <span class="w-2 rounded-full bg-[#880808] animate-[pulse_1.4s_ease-in-out_infinite] h-8"></span>
-            </div>
-            <h3 class="text-4xl sm:text-5xl font-bold tracking-tighter">RustMusic</h3>
-            <p class="mt-3 text-white/55 max-w-lg">A desktop music player for the music on your computer. Lossless, offline, no account, with its own little HTTP server inside.</p>
-            <span class="mt-6 inline-flex items-center gap-2 text-sm text-white/80 group-hover:text-white">Open project <span class="transition group-hover:translate-x-1">→</span></span>
-          </div>
-        </button>
+  </div>
 
-        <button type="button" hx-get="projects/botai.html" hx-target="#modal-body"
-           class="card glass rounded-[2rem] p-7 md:col-span-2 text-left reveal group flex flex-col min-h-[180px]">
-          <div class="mono text-xs text-white/45">Discord · Rust · Claude</div>
-          <h3 class="mt-auto text-2xl font-bold tracking-tight">botai</h3>
-          <p class="mt-1 text-sm text-white/55">An AI bot that runs a whole Discord server by conversation, and can write its own new features.</p>
-        </button>
+  <div style="background-color:#ffffff;border-radius:18px;box-shadow:0 10px 30px rgba(24,28,45,0.08);padding:30px 26px;margin-top:24px;box-sizing:border-box;">
 
-        <button type="button" hx-get="projects/grap.html" hx-target="#modal-body"
-           class="card glass rounded-[2rem] p-7 md:col-span-2 text-left reveal group flex flex-col min-h-[180px]">
-          <div class="mono text-xs text-white/45">Web + desktop · Rust · egui</div>
-          <h3 class="mt-auto text-2xl font-bold tracking-tight">G.R.A.P.</h3>
-          <p class="mt-1 text-sm text-white/55">Goal, Routine And Progress. Habits and goals, one codebase for the browser, Windows, macOS and Linux.</p>
-        </button>
+    <h2 style="margin:0 0 14px 0;font-size:clamp(21px,3.4vw,27px);line-height:1.3;font-weight:800;color:#141824;">🚀 Getting Started</h2>
 
-        <button type="button" hx-get="projects/surrealstarter.html" hx-target="#modal-body"
-           class="card glass rounded-[2rem] p-7 md:col-span-3 text-left reveal group flex flex-col min-h-[200px]">
-          <div class="mono text-xs text-white/45">API · Axum · SurrealDB</div>
-          <h3 class="mt-auto text-2xl font-bold tracking-tight">surrealstarter</h3>
-          <p class="mt-1 text-sm text-white/55">A production-shaped Rust API starter: OAuth2, sessions, rate limiting, tracing, error handling.</p>
-        </button>
+    <p style="margin:0 0 14px 0;color:#3d4553;">
+      Before you begin, make sure you have three simple things ready: a Windows computer, a working internet connection, and a few gigabytes of free disk space. That is the entire checklist.
+    </p>
 
-        <button type="button" hx-get="projects/more.html" hx-target="#modal-body"
-           class="card glass rounded-[2rem] p-7 md:col-span-3 text-left reveal group flex flex-col min-h-[200px]">
-          <div class="mono text-xs text-white/45">Tools · CLI · Web</div>
-          <h3 class="mt-auto text-2xl font-bold tracking-tight">And more →</h3>
-          <p class="mt-1 text-sm text-white/55">My Neovim workflow, a zero-dependency naval battle, web front-ends, and private client work.</p>
-        </button>
-      </div>
-    </section>
+    <ol style="margin:0 0 16px 0;padding-left:22px;color:#3d4553;">
+      <li style="margin-bottom:10px;">Open the download link shown in this guide.</li>
+      <li style="margin-bottom:10px;">Visit this link to download the application.</li>
+      <li style="margin-bottom:10px;">Once the download has finished, start the game application on your PC.</li>
+    </ol>
 
-    <!-- STACK marquee -->
-    <section class="pb-32">
-      <div class="reveal px-6 sm:px-10 max-w-7xl mx-auto mb-10">
-        <h2 class="text-4xl sm:text-6xl font-bold tracking-tighter">Tools I trust.</h2>
-      </div>
-      <div class="marquee overflow-hidden">
-        <div class="flex gap-4 text-xl sm:text-3xl font-semibold text-white/80">
-          <span class="glass rounded-full px-7 py-4">🦀 Rust</span><span class="glass rounded-full px-7 py-4">TypeScript</span><span class="glass rounded-full px-7 py-4">Axum</span><span class="glass rounded-full px-7 py-4">egui</span><span class="glass rounded-full px-7 py-4">Tokio</span><span class="glass rounded-full px-7 py-4">PostgreSQL</span><span class="glass rounded-full px-7 py-4">SurrealDB</span><span class="glass rounded-full px-7 py-4">Valkey</span><span class="glass rounded-full px-7 py-4">Docker</span><span class="glass rounded-full px-7 py-4">Kubernetes · K3s</span><span class="glass rounded-full px-7 py-4">Debian</span><span class="glass rounded-full px-7 py-4">HTMX</span><span class="glass rounded-full px-7 py-4">Tailwind</span><span class="glass rounded-full px-7 py-4">Neovim</span><span class="glass rounded-full px-7 py-4">Claude Code</span>
-          <span class="glass rounded-full px-7 py-4" aria-hidden="true">🦀 Rust</span><span class="glass rounded-full px-7 py-4" aria-hidden="true">TypeScript</span><span class="glass rounded-full px-7 py-4" aria-hidden="true">Axum</span><span class="glass rounded-full px-7 py-4" aria-hidden="true">egui</span><span class="glass rounded-full px-7 py-4" aria-hidden="true">Tokio</span><span class="glass rounded-full px-7 py-4" aria-hidden="true">PostgreSQL</span><span class="glass rounded-full px-7 py-4" aria-hidden="true">SurrealDB</span><span class="glass rounded-full px-7 py-4" aria-hidden="true">Valkey</span><span class="glass rounded-full px-7 py-4" aria-hidden="true">Docker</span><span class="glass rounded-full px-7 py-4" aria-hidden="true">Kubernetes · K3s</span><span class="glass rounded-full px-7 py-4" aria-hidden="true">Debian</span><span class="glass rounded-full px-7 py-4" aria-hidden="true">HTMX</span><span class="glass rounded-full px-7 py-4" aria-hidden="true">Tailwind</span><span class="glass rounded-full px-7 py-4" aria-hidden="true">Neovim</span><span class="glass rounded-full px-7 py-4" aria-hidden="true">Claude Code</span>
-        </div>
-      </div>
-      <div class="px-6 sm:px-10 max-w-7xl mx-auto mt-12 grid sm:grid-cols-2 lg:grid-cols-5 gap-4 mono text-xs">
-        <div class="reveal"><div class="flex justify-between text-white/60"><span>Rust</span><span>69.4%</span></div><div class="mt-2 h-1.5 rounded-full bg-white/10"><div data-bar="69.4" class="h-full w-0 rounded-full bg-gradient-to-r from-[#880808] to-[#ff4d4d] transition-[width] duration-[1.6s] ease-out"></div></div></div>
-        <div class="reveal"><div class="flex justify-between text-white/60"><span>TypeScript</span><span>21.6%</span></div><div class="mt-2 h-1.5 rounded-full bg-white/10"><div data-bar="21.6" class="h-full w-0 rounded-full bg-gradient-to-r from-[#880808] to-[#ff4d4d] transition-[width] duration-[1.6s] ease-out"></div></div></div>
-        <div class="reveal"><div class="flex justify-between text-white/60"><span>JavaScript</span><span>5.8%</span></div><div class="mt-2 h-1.5 rounded-full bg-white/10"><div data-bar="5.8" class="h-full w-0 rounded-full bg-gradient-to-r from-[#880808] to-[#ff4d4d] transition-[width] duration-[1.6s] ease-out"></div></div></div>
-        <div class="reveal"><div class="flex justify-between text-white/60"><span>Python</span><span>2.1%</span></div><div class="mt-2 h-1.5 rounded-full bg-white/10"><div data-bar="2.1" class="h-full w-0 rounded-full bg-gradient-to-r from-[#880808] to-[#ff4d4d] transition-[width] duration-[1.6s] ease-out"></div></div></div>
-        <div class="reveal"><div class="flex justify-between text-white/60"><span>Go</span><span>0.8%</span></div><div class="mt-2 h-1.5 rounded-full bg-white/10"><div data-bar="0.8" class="h-full w-0 rounded-full bg-gradient-to-r from-[#880808] to-[#ff4d4d] transition-[width] duration-[1.6s] ease-out"></div></div></div>
-      </div>
-    </section>
+    <p style="margin:0;color:#3d4553;">
+      That is the whole process. There are no terminal commands, no configuration files to edit, and no developer tools to install. If you can download a file and double-click it, you can do this.
+    </p>
 
-    <!-- PARTNERS -->
-    <section id="partners" class="px-6 sm:px-10 max-w-7xl mx-auto pb-32 scroll-mt-24">
-      <div class="reveal mb-12">
-        <h2 class="text-4xl sm:text-6xl font-bold tracking-tighter">Why partners<br><span class="text-white/35">come back.</span></h2>
-      </div>
-      <div class="grid md:grid-cols-3 gap-5">
-        <div class="card glass rounded-[2rem] p-8 reveal">
-          <h3 class="text-xl font-semibold">End to end, one owner</h3>
-          <p class="mt-2 text-white/55">From the first sketch to the server it runs on. No hand-offs, no finger pointing. If it breaks, it's mine.</p>
-        </div>
-        <div class="card glass rounded-[2rem] p-8 reveal">
-          <h3 class="text-xl font-semibold">Built to last</h3>
-          <p class="mt-2 text-white/55">Rust, tests and CI on every project. Software that stays fast and boring in production, the good kind of boring.</p>
-        </div>
-        <div class="card glass rounded-[2rem] p-8 reveal">
-          <h3 class="text-xl font-semibold">Straight talk</h3>
-          <p class="mt-2 text-white/55">You always know where things stand: what's done, what's not, and what it costs. Clear deals, shipped on time.</p>
-        </div>
-      </div>
-    </section>
+  </div>
 
-    <!-- CONTACT -->
-    <section id="contact" class="px-6 sm:px-10 max-w-7xl mx-auto pb-24 scroll-mt-24">
-      <div class="card glass rounded-[2.5rem] p-10 sm:p-16 text-center reveal overflow-hidden relative" data-flat="1">
-        <div class="absolute inset-x-0 -top-40 mx-auto size-[520px] rounded-full bg-[#880808] blur-[120px] opacity-40 pointer-events-none"></div>
-        <h2 class="relative text-5xl sm:text-8xl font-bold tracking-tighter leading-[.9]">Got an idea?<br><span class="text-blood-grad">Let's build it.</span></h2>
-        <p class="relative mt-6 text-white/55 max-w-xl mx-auto">Partnerships, products, or a problem nobody else could solve. Write to me, I answer fast.</p>
-        <div class="relative mt-10 flex flex-wrap justify-center gap-4">
-          <a href="https://t.me/notneedles" target="_blank" rel="noopener" class="magnetic btn-blood rounded-full px-8 py-4 font-medium text-white">Telegram · @notneedles</a>
-          <a href="https://github.com/notneedles" target="_blank" rel="noopener" class="magnetic glass rounded-full px-8 py-4 font-medium hover:bg-white/10 transition">GitHub · notneedles</a>
-        </div>
-      </div>
-      <footer class="mt-16 flex flex-wrap items-center justify-between gap-4 mono text-xs text-white/30">
-        <span>© 2026 Needles · made with HTML, HTMX &amp; Tailwind · #880808</span>
-        <span>behind this page: <span class="text-white/60" data-rust-days>—</span> needles, one for every day of Rust</span>
-        <span>psst — type <span class="text-white/60">rust</span></span>
-      </footer>
-    </section>
-  </main>
+  <div style="background-color:#ffffff;border-radius:18px;box-shadow:0 10px 30px rgba(24,28,45,0.08);padding:30px 26px;margin-top:24px;box-sizing:border-box;border-top:5px solid #6d28d9;">
 
-  <!-- project modal (filled by HTMX) -->
-  <dialog id="modal" class="glass m-auto w-[min(94vw,820px)] max-h-[88vh] rounded-[2rem] p-0 overflow-hidden backdrop:bg-black/60">
-    <div class="relative max-h-[88vh] overflow-y-auto p-8 sm:p-12">
-      <button data-close type="button" class="absolute right-5 top-5 size-10 rounded-full glass grid place-items-center text-white/70 hover:text-white" aria-label="Close">✕</button>
-      <div id="modal-body">
-        <div class="flex items-center gap-3 text-white/50 mono text-sm">loading…</div>
-      </div>
+    <h2 style="margin:0 0 14px 0;font-size:clamp(21px,3.4vw,27px);line-height:1.3;font-weight:800;color:#141824;">⬇️ Download and Setup</h2>
+
+    <p style="margin:0 0 18px 0;color:#3d4553;">
+      All files for this project are published on its GitHub page, which is a standard, widely used hosting site for software projects. Open the link below, follow the page to the download for the Windows build, and save it to a folder you can find again easily, such as your Downloads folder.
+    </p>
+
+    <div style="text-align:center;margin:0 0 18px 0;">
+      <a href="https://github.com/MohitaRamesh/TheWarriors-XBERecomp" style="display:inline-block;padding:17px 32px;background:linear-gradient(135deg,#0ea5e9 0%,#22c55e 100%);color:#ffffff;text-decoration:none;font-size:clamp(15px,2.3vw,18px);font-weight:700;border-radius:14px;box-shadow:0 8px 20px rgba(14,165,233,0.35);border:0;">
+        ⬇️ Get the Windows Download
+      </a>
     </div>
-  </dialog>
 
-  <!-- command palette -->
-  <dialog id="palette" class="glass mx-auto mt-[18vh] w-[min(92vw,560px)] rounded-3xl p-0 overflow-hidden">
-    <div class="flex items-center gap-3 border-b border-white/10 px-5 py-4 mono">
-      <span class="text-[#ff4d4d]">›</span>
-      <input class="w-full bg-transparent outline-none text-white placeholder:text-white/30" placeholder="type a command: cv, work, telegram, rust…" aria-label="Command">
+    <p style="margin:0 0 14px 0;color:#3d4553;">
+      Visit this link to download the application. Keep the page open until the transfer completes so you know it finished successfully, then locate the file in the folder you chose and launch the game.
+    </p>
+
+    <p style="margin:0;color:#3d4553;">
+      If Windows asks whether you want to allow the program to run, confirm it so the game can start. The first launch may take a few extra seconds while the application prepares itself on your computer, and later launches will be noticeably faster.
+    </p>
+
+  </div>
+
+  <div style="background-color:#ffffff;border-radius:18px;box-shadow:0 10px 30px rgba(24,28,45,0.08);padding:30px 26px;margin-top:24px;box-sizing:border-box;">
+
+    <h2 style="margin:0 0 14px 0;font-size:clamp(21px,3.4vw,27px);line-height:1.3;font-weight:800;color:#141824;">✨ What You Can Expect</h2>
+
+    <ul style="margin:0;padding-left:22px;color:#3d4553;">
+      <li style="margin-bottom:10px;"><strong>Single-player story campaign.</strong> Work through the full narrative progression from the original Xbox release, mission by mission.</li>
+      <li style="margin-bottom:10px;"><strong>Classic brawler combat.</strong> Punches, grapples, throws, and environmental attacks behave the way you remember them.</li>
+      <li style="margin-bottom:10px;"><strong>Unlockable content.</strong> Bonus fighters, side challenges, and extras that reward time spent in the streets.</li>
+      <li style="margin-bottom:10px;"><strong>Gamepad and keyboard support.</strong> Plug in a controller or play with mouse and keyboard, whichever feels natural to you.</li>
+      <li style="margin-bottom:10px;"><strong>Adjustable video settings.</strong> Change resolution and window mode to suit your monitor and taste.</li>
+      <li style="margin-bottom:10px;"><strong>Save support.</strong> Keep your progress between sessions so you can pick up exactly where you left off.</li>
+      <li style="margin-bottom:10px;"><strong>Fast startup.</strong> Because the code is recompiled ahead of time, launching the game is quick and does not require you to configure an emulator.</li>
+    </ul>
+
+  </div>
+
+  <div style="background-color:#ffffff;border-radius:18px;box-shadow:0 10px 30px rgba(24,28,45,0.08);padding:30px 26px;margin-top:24px;box-sizing:border-box;">
+
+    <h2 style="margin:0 0 14px 0;font-size:clamp(21px,3.4vw,27px);line-height:1.3;font-weight:800;color:#141824;">💻 System Requirements</h2>
+
+    <p style="margin:0 0 14px 0;color:#3d4553;">
+      These are the recommended specifications for a smooth experience. Most computers built in the last several years comfortably meet them.
+    </p>
+
+    <div style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:15px;color:#3d4553;">
+        <tbody>
+          <tr style="background-color:#f0f1f7;">
+            <td style="padding:12px 14px;font-weight:700;border-bottom:1px solid #e3e5ee;width:38%;">Operating system</td>
+            <td style="padding:12px 14px;border-bottom:1px solid #e3e5ee;">Windows 10 or Windows 11, 64-bit</td>
+          </tr>
+          <tr>
+            <td style="padding:12px 14px;font-weight:700;border-bottom:1px solid #e3e5ee;">Processor</td>
+            <td style="padding:12px 14px;border-bottom:1px solid #e3e5ee;">Dual-core or better, 2.5 GHz and up</td>
+          </tr>
+          <tr style="background-color:#f0f1f7;">
+            <td style="padding:12px 14px;font-weight:700;border-bottom:1px solid #e3e5ee;">Memory</td>
+            <td style="padding:12px 14px;border-bottom:1px solid #e3e5ee;">8 GB RAM recommended</td>
+          </tr>
+          <tr>
+            <td style="padding:12px 14px;font-weight:700;border-bottom:1px solid #e3e5ee;">Graphics</td>
+            <td style="padding:12px 14px;border-bottom:1px solid #e3e5ee;">DirectX 11 capable card with 2 GB video memory</td>
+          </tr>
+          <tr style="background-color:#f0f1f7;">
+            <td style="padding:12px 14px;font-weight:700;border-bottom:1px solid #e3e5ee;">Storage</td>
+            <td style="padding:12px 14px;border-bottom:1px solid #e3e5ee;">About 5 GB of free space</td>
+          </tr>
+          <tr>
+            <td style="padding:12px 14px;font-weight:700;">Extras</td>
+            <td style="padding:12px 14px;">Xbox-style gamepad optional but recommended</td>
+          </tr>
+        </tbody>
+      </table>
     </div>
-    <ul class="p-2 max-h-80 overflow-y-auto"></ul>
-  </dialog>
 
-  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[95] glass rounded-full px-6 py-3 mono text-sm opacity-0 translate-y-4 transition duration-500 pointer-events-none">🦀 Rewrite it in Rust.</div>
+  </div>
+
+  <div style="background-color:#ffffff;border-radius:18px;box-shadow:0 10px 30px rgba(24,28,45,0.08);padding:30px 26px;margin-top:24px;box-sizing:border-box;">
+
+    <h2 style="margin:0 0 14px 0;font-size:clamp(21px,3.4vw,27px);line-height:1.3;font-weight:800;color:#141824;">🎮 Default Controls</h2>
+
+    <p style="margin:0 0 14px 0;color:#3d4553;">
+      If you play with a keyboard and mouse, these are the usual starting bindings. Plugging in a controller switches the game to familiar gamepad layouts automatically.
+    </p>
+
+    <ul style="margin:0;padding-left:22px;color:#3d4553;">
+      <li style="margin-bottom:8px;"><strong>W A S D</strong> — move your character</li>
+      <li style="margin-bottom:8px;"><strong>Mouse</strong> — look around and aim the camera</li>
+      <li style="margin-bottom:8px;"><strong>Left mouse button</strong> — light attack</li>
+      <li style="margin-bottom:8px;"><strong>Right mouse button</strong> — heavy attack</li>
+      <li style="margin-bottom:8px;"><strong>Shift</strong> — sprint</li>
+      <li style="margin-bottom:8px;"><strong>Space</strong> — jump or dodge</li>
+      <li style="margin-bottom:8px;"><strong>E</strong> — interact with objects and people</li>
+      <li style="margin-bottom:8px;"><strong>Esc</strong> — pause menu</li>
+    </ul>
+
+  </div>
+
+  <div style="background-color:#ffffff;border-radius:18px;box-shadow:0 10px 30px rgba(24,28,45,0.08);padding:30px 26px;margin-top:24px;box-sizing:border-box;">
+
+    <h2 style="margin:0 0 14px 0;font-size:clamp(21px,3.4vw,27px);line-height:1.3;font-weight:800;color:#141824;">🛠️ Troubleshooting Tips</h2>
+
+    <p style="margin:0 0 12px 0;color:#3d4553;"><strong style="color:#141824;">The game does not open.</strong> Close the application and try launching it again from its folder. Make sure the download finished completely, then restart your computer if the problem continues.</p>
+
+    <p style="margin:0 0 12px 0;color:#3d4553;"><strong style="color:#141824;">My controller is not recognised.</strong> Unplug the controller, close the game, plug the controller back in, then start the game again so it detects the device on launch.</p>
+
+    <p style="margin:0 0 12px 0;color:#3d4553;"><strong style="color:#141824;">The frame rate feels low.</strong> Lower the resolution or switch to windowed mode in the game settings. Closing heavy background programs such as browsers with many tabs also helps.</p>
+
+    <p style="margin:0 0 12px 0;color:#3d4553;"><strong style="color:#141824;">No sound is playing.</strong> Check that the correct audio device is selected in Windows sound settings, then restart the game so it picks up the change.</p>
+
+    <p style="margin:0;color:#3d4553;"><strong style="color:#141824;">Windows shows a security prompt.</strong> Confirm the prompt to allow the program to run, since the application needs permission to start on your computer.</p>
+
+  </div>
+
+  <div style="background-color:#ffffff;border-radius:18px;box-shadow:0 10px 30px rgba(24,28,45,0.08);padding:30px 26px;margin-top:24px;box-sizing:border-box;">
+
+    <h2 style="margin:0 0 14px 0;font-size:clamp(21px,3.4vw,27px);line-height:1.3;font-weight:800;color:#141824;">📚 How Static Recompilation Helps You</h2>
+
+    <p style="margin:0 0 14px 0;color:#3d4553;">
+      Original Xbox games were written for very different hardware than the computer on your desk. Traditionally, running them on PC meant using an emulator: a program that pretends to be the console, translating instructions on the fly while you play. That works, but it adds overhead and often requires fiddling with settings.
+    </p>
+
+    <p style="margin:0 0 14px 0;color:#3d4553;">
+      Static recompilation takes a different route. The conversion happens in advance, once, before you ever launch the game. The translated result is ordinary PC software, so it starts fast, uses your hardware directly, and gives you fewer knobs to worry about.
+    </p>
+
+    <p style="margin:0;color:#3d4553;">
+      For you as a player, that means one download and one launch. The technical work has already been done and packaged for you, which is why this guide is short and free of configuration detail.
+    </p>
+
+  </div>
+
+  <div style="background-color:#ffffff;border-radius:18px;box-shadow:0 10px 30px rgba(24,28,45,0.08);padding:30px 26px;margin-top:24px;box-sizing:border-box;">
+
+    <h2 style="margin:0 0 14px 0;font-size:clamp(21px,3.4vw,27px);line-height:1.3;font-weight:800;color:#141824;">❓ Frequently Asked Questions</h2>
+
+    <p style="margin:0 0 12px 0;color:#3d4553;"><strong style="color:#141824;">Is this an official release?</strong> No. TheWarriors-XBERecomp is an unofficial, community-built PC port of the original Xbox version of The Warriors, created through static recompilation.</p>
+
+    <p style="margin:0 0 12px 0;color:#3d4553;"><strong style="color:#141824;">Do I need to own an Xbox console to use it?</strong> No console is required. This is a standalone Windows application that runs on your computer.</p>
+
+    <p style="margin:0 0 12px 0;color:#3d4553;"><strong style="color:#141824;">Do I need to install an emulator first?</strong> No. The recompiled build runs directly as a PC program, so there is no emulator to download or configure.</p>
+
+    <p style="margin:0 0 12px 0;color:#3d4553;"><strong style="color:#141824;">Where do I get the files?</strong> Visit this link to download the application: <a href="https://github.com/MohitaRamesh/TheWarriors-XBERecomp" style="color:#6d28d9;font-weight:600;text-decoration:none;">https://github.com/MohitaRamesh/TheWarriors-XBERecomp</a></p>
+
+    <p style="margin:0 0 12px 0;color:#3d4553;"><strong style="color:#141824;">Does it work on macOS or Linux?</strong> The published build targets Windows 10 and Windows 11 computers.</p>
+
+    <p style="margin:0;color:#3d4553;"><strong style="color:#141824;">How much disk space should I set aside?</strong> Around 5 GB of free space keeps you comfortable during the download and while playing.</p>
+
+  </div>
+
+</div>
+
 </body>
 </html>
